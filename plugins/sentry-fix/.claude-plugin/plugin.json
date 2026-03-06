@@ -1,0 +1,5 @@
+{
+  "name": "sentry-fix",
+  "description": "Triage and fix production errors from Sentry with a guided workflow",
+  "version": "1.0.0"
+}

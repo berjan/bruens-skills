@@ -1,0 +1,22 @@
+{
+  "name": "bruens-skills",
+  "owner": {
+    "name": "Berjan Bruens"
+  },
+  "metadata": {
+    "description": "Skills and tools by Bruens Duurzame Technieken"
+  },
+  "plugins": [
+    {
+      "name": "sentry-fix",
+      "source": "./plugins/sentry-fix",
+      "description": "Triage and fix production errors from Sentry with a guided workflow",
+      "version": "1.0.0",
+      "author": {
+        "name": "Berjan Bruens"
+      },
+      "keywords": ["sentry", "debugging", "error-tracking", "bug-fix"],
+      "category": "devtools"
+    }
+  ]
+}
